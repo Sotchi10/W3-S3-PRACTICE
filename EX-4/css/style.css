@@ -1,0 +1,72 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    
+}
+.profileCard {
+    align-self: center;
+    width: 360px;
+    height: 650px;
+    border-radius: 45px;
+    box-shadow: 0 4px 8px 0 rgba(60, 92, 255, 0.2), 0 6px 20px 0 rgba(8, 0, 255, 0.19);
+    border: 8px solid rgb(0, 0, 0);
+}
+.profileCard .pfp {
+    height: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.profileCard .follows {
+    height: 9%;
+    justify-content: space-evenly;
+    display: flex;
+}
+.profileCard .follows .social {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: auto;
+}
+.profileCard .bio {
+    margin: 0 20%;
+    text-align: center;
+}
+.profileCard .options {
+    height: 3.5%;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.profileCard .options a {
+    text-decoration: none;
+    color: black;
+}
+.profileCard .options h5:hover {
+    background-color: rgba(144, 144, 144, 0.419);
+    padding: 6px;
+    border-radius: 5px;
+}
+.profileCard .contents {
+    width: 100%;
+    gap: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
